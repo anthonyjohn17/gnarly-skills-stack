@@ -1,0 +1,21 @@
+MIT License — top-level aggregator documentation only
+
+Copyright (c) 2026 John Anthony (https://github.com/anthonyjohn17)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the documentation files in this repository’s root directory (for example,
+README.md, AGENTS.md, and SKILLS.md that do not reproduce
+third-party substantive text), to deal in those materials without restriction,
+including without limitation the rights to use, copy, merge, publish,
+distribute, sublicense, and/or sell copies subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of such top-level documentation.
+
+THE DOCUMENTATION IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND.
+
+---
+
+Third-party code and skill content bundled in subdirectories of this repository
+are subject to THEIR OWN licenses and copyrights. Upstream attribution and
+verbatim license texts are preserved alongside those materials.

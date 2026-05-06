@@ -1,0 +1,21 @@
+.DS_Store
+**/.DS_Store
+
+# Cursor IDE local exports / chat transcripts (keep out of portfolio remote)
+.cursor/
+
+# Dependencies & build churn (when running installers or web apps inside subtrees)
+node_modules/
+**/node_modules/
+
+# Logs & env
+*.log
+.env
+.env.*
+!.env.example
+
+# Common build outputs
+dist/
+.next/
+coverage/
+*.tsbuildinfo
